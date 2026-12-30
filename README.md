@@ -58,7 +58,7 @@ Necesitas JDK 17 o superior y una base de datos Oracle.
 1. Clona el repositorio:
 
    ```bash
-   git clone https://github.com/Arthur0393/school-management-api.git
+   git clone https://github.com/carlosarturo-dev/school-management-api.git
    cd school-management-api
    ```
 
@@ -102,4 +102,4 @@ src/main/java/com/carlos/escuela
 
 ## Autor
 
-**Carlos Arturo Romero** · [@Arthur0393](https://github.com/Arthur0393)
+**Carlos Arturo Romero** · [@carlosarturo-dev](https://github.com/carlosarturo-dev)
